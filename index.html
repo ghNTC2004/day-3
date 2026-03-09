@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IdeaBoard | Team Collaboration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Design is handled in CSS -->
+    <div class="container">
+        <div class="card">
+            <!-- HEADER SECTION & LOGO -->
+            <header class="card-header">
+                <div class="logo-area">
+                    <div class="icon-circle">
+                        <i data-lucide="sparkles" class="logo-icon"></i>
+                    </div>
+                    <span class="version-tag">PRO v1.0</span>
+                </div>
+                <h1>Group Idea Board</h1>
+                <p class="subtitle">Collaborate and innovate with your team in real-time.</p>
+            </header>
+            
+            <div class="input-section">
+                <div class="input-row">
+                    <!-- NAME DROPDOWN -->
+                    <div class="input-wrapper select-box">
+                        <i data-lucide="user" class="field-icon"></i>
+                        <select id="name-select" class="input-field">
+                            <option value="" disabled selected>Select your name...</option>
+                            <option value="Alice">Alice</option>
+                            <option value="Bob">Bob</option>
+                            <option value="Charlie">Charlie</option>
+                            <option value="Diana">Diana</option>
+                        </select>
+                    </div>
+
+                    <!-- TEXT INPUT -->
+                    <div class="input-wrapper text-box">
+                        <i data-lucide="edit-3" class="field-icon"></i>
+                        <input type="text" id="idea-input" class="input-field" placeholder="Share your brilliant idea..." aria-label="Idea input">
+                    </div>
+
+                    <!-- ACTION BUTTONS (ADD & RESET) -->
+                    <div class="action-buttons">
+                        <button id="add-idea-btn" class="btn-primary" title="Add Idea">
+                            <span>Add</span>
+                            <i data-lucide="send" class="btn-icon"></i>
+                        </button>
+                        <button id="reset-btn" class="btn-reset" title="Reset Input">
+                            <i data-lucide="trash-2" class="btn-icon"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTENT AREA & IDEA COUNTER -->
+            <main class="content-area">
+                <div class="content-header">
+                    <div class="title-with-icon">
+                        <i data-lucide="list" class="section-icon"></i>
+                        <h2>Latest Contributions</h2>
+                    </div>
+                    <div id="idea-count" class="counter-badge">0 ideas total</div>
+                </div>
+
+                <ul id="idea-list" class="idea-feed">
+                    <li class="empty-state">
+                        <div class="empty-illustration">
+                            <i data-lucide="inbox" class="empty-icon"></i>
+                        </div>
+                        <p>No ideas shared yet. Be the first to spark an inspiration!</p>
+                    </li>
+                </ul>
+            </main>
+
+            <!-- FOOTER SECTION -->
+            <footer class="card-footer">
+                <div class="footer-col">
+                    <p>&copy; 2026 IdeaBoard Collaboration Tool</p>
+                </div>
+                <div class="footer-col status">
+                    <span class="status-dot"></span>
+                    <span>System Online</span>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize all Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
